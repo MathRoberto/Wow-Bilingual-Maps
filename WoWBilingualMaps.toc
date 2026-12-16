@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: WoW Bilingual Maps
+## Title-ptBR: WoW Bilingual Maps |cff9d9d9d(Multilíngue / EN)|r
+## Notes: Hover a zone, city or continent on the OpenMap world map to see its name in your language and in one or more extra languages. Nothing is drawn on the map.
+## Notes-ptBR: Passe o mouse sobre uma zona, cidade ou continente no mapa do OpenMap e veja o nome no seu idioma e em um ou mais idiomas extras. Nada fica desenhado no mapa.
+## Author: Maromushi
+## Version: 1.0.4
+## OptionalDeps: OpenMap
+## SavedVariables: WoWBilingualMapsDB
+
+Locales\enUS.lua
+Locales\ptBR.lua
+Locales\pack_ptBR.lua
+Locales\pack_deDE.lua
+Locales\pack_esES.lua
+Locales\pack_esMX.lua
+Locales\pack_frFR.lua
+Locales\pack_koKR.lua
+Locales\pack_ruRU.lua
+Locales\pack_zhCN.lua
+Locales\pack_zhTW.lua
+Data\ZoneInfo.lua
+Data\SubzonesEN.lua
+Core.lua
+Options.lua
+MinimapButton.lua
